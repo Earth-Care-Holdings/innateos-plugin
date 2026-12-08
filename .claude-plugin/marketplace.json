@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "innateos",
+  "owner": {
+    "name": "InnateOS",
+    "url": "https://innateos.app"
+  },
+  "description": "The InnateOS plugin for Claude: skills, a start command and the InnateOS connector (OAuth).",
+  "plugins": [
+    {
+      "name": "innateos",
+      "source": "./",
+      "description": "Run your enterprise from Claude with InnateOS.",
+      "homepage": "https://innateos.app/claude",
+      "category": "productivity",
+      "tags": ["goals", "campaigns", "crm", "knowledge"]
+    }
+  ]
+}

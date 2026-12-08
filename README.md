@@ -1,0 +1,44 @@
+# InnateOS for Claude
+
+InnateOS is the enterprise intelligence workspace for founders and leaders who build for excellence over extraction. This plugin connects Claude to your InnateOS account so you can run your enterprise from a conversation: Claude learns where your business is and where you want it to go, keeps that knowledge in InnateOS, drafts your goals and drafts campaigns across every social account and page you post from.
+
+Anything that publishes, sends or moves money comes back to you in InnateOS for a yes. Claude prepares; you decide.
+
+## What's inside
+
+- **The InnateOS connector** (remote MCP server at `https://innateos.app/mcp`, OAuth sign-in with your InnateOS email; no API key).
+- **Skills**
+  - `getting-started`: finds your enterprise, reads where it stands, names one next step.
+  - `founder-interview`: a guided conversation about your goals, offers, customers, funnel and channels, saved to InnateOS so nobody asks twice.
+  - `goals`: drafts a dated cycle of objectives with key results you can check off.
+  - `campaigns`: drafts one post per account (several LinkedIn pages, Facebook Pages, Instagram accounts and more) and hands you the review links.
+- **Command** `/innateos:start`.
+
+## Install
+
+**Claude (web, desktop and mobile).** Add the connector: Settings → Connectors → Add custom connector → name `InnateOS`, URL `https://innateos.app/mcp`. Select Connect and sign in with the email you use for InnateOS. Once the plugin is listed in the Claude directory you can also add it from Customize → Plugins.
+
+**Claude Code.**
+
+```
+/plugin marketplace add Earth-Care-Holdings/innateos-plugin
+/plugin install innateos@innateos
+```
+
+Then run `/mcp`, choose `innateos` and sign in.
+
+Already connected Earth Care Network? That connector keeps working. Your Earth Care Network sign-in is your InnateOS sign-in: same email, same enterprises.
+
+## What the plugin sends and stores
+
+- The skills are instructions for Claude; they run no code on your computer.
+- Claude talks only to the InnateOS connector at `innateos.app`, and only when you ask it to do something. What it reads and writes there (your enterprise's context, goals, contacts, campaign drafts) is stored in your InnateOS account, the same data you see in the InnateOS app.
+- Sign-in uses OAuth. You choose what Claude may do (read, draft, sell, refer, publish) on the consent screen, and you can disconnect at any time in your Claude connector settings.
+
+## Support
+
+Questions or problems: visit https://innateos.app/claude.
+
+## License
+
+MIT. See `LICENSE`.

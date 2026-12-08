@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "innateos",
+  "displayName": "InnateOS",
+  "version": "1.0.0",
+  "description": "Run your enterprise from Claude with InnateOS: understand where the business is and where it wants to go, set goals, keep its knowledge, and draft campaigns across every account you post from. Anything that publishes, sends or moves money waits for your yes in InnateOS.",
+  "author": {
+    "name": "InnateOS",
+    "url": "https://innateos.app"
+  },
+  "homepage": "https://innateos.app/claude",
+  "privacyPolicyUrl": "https://www.earthcare.network/legal/privacy",
+  "license": "MIT",
+  "keywords": [
+    "innateos",
+    "enterprise",
+    "goals",
+    "campaigns",
+    "crm",
+    "knowledge"
+  ],
+  "mcpServers": {
+    "innateos": {
+      "type": "http",
+      "url": "https://innateos.app/mcp"
+    }
+  }
+}
