@@ -1,8 +1,18 @@
 # InnateOS for Claude
 
-InnateOS is the enterprise intelligence workspace for founders and leaders who build for excellence over extraction. This plugin connects Claude to your InnateOS account so you can run your enterprise from a conversation: Claude learns where your business is and where you want it to go, keeps that knowledge in InnateOS, drafts your goals and drafts campaigns across every social account and page you post from.
+![InnateOS](.claude-plugin/icon.png)
+
+InnateOS is the enterprise intelligence workspace for founders and leaders who build for excellence over extraction. It is made for growing practices and mission-driven businesses: law firms, wellness practitioners, regenerative and local businesses, and the agencies that serve them. This plugin connects Claude to your InnateOS account so you can run your enterprise from a conversation: Claude learns where your business is and where you want it to go, keeps that knowledge in InnateOS, drafts your goals and drafts campaigns across every social account and page you post from.
 
 Anything that publishes, sends or moves money comes back to you in InnateOS for a yes. Claude prepares; you decide.
+
+## What you can ask
+
+- "Where does my business stand, and what should I do next?"
+- "Set our goals for this quarter."
+- "Find 10 customers like our best one."
+- "Draft this week's posts for our LinkedIn and Instagram."
+- "Write this month's newsletter."
 
 ## What's inside
 
