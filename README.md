@@ -12,6 +12,8 @@ Anything that publishes, sends or moves money comes back to you in InnateOS for 
   - `founder-interview`: a guided conversation about your goals, offers, customers, funnel and channels, saved to InnateOS so nobody asks twice.
   - `goals`: drafts a dated cycle of objectives with key results you can check off.
   - `campaigns`: drafts one post per account (several LinkedIn pages, Facebook Pages, Instagram accounts and more) and hands you the review links.
+  - `find-customers`: builds a lead list of businesses like your best customer and adds them to your CRM for review.
+  - `write-newsletter`: drafts a newsletter issue in your voice; it sends only after your yes.
 - **Command** `/innateos:start`.
 
 ## Install
