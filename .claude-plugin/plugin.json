@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "innateos",
   "displayName": "InnateOS",
-  "version": "1.1.0",
-  "description": "Run your enterprise from Claude with InnateOS: understand where the business is and where it wants to go, set goals, keep its knowledge, and draft campaigns across every account you post from. Anything that publishes, sends or moves money waits for your yes in InnateOS.",
+  "version": "1.2.0",
+  "description": "InnateOS runs your business from Claude: set goals, find customers like your best ones, draft social campaigns and newsletters, and keep a living knowledge graph of your enterprise. Built for founders of growing practices and mission-driven businesses (law firms, wellness practitioners, regenerative and local businesses, agencies). Anything that publishes, sends or moves money waits for your yes in InnateOS.",
   "author": {
     "name": "InnateOS",
     "url": "https://innateos.app"
@@ -13,11 +13,23 @@
   "license": "MIT",
   "keywords": [
     "innateos",
-    "enterprise",
+    "small-business",
+    "founder",
+    "practice-growth",
+    "law-firm",
+    "wellness",
+    "regenerative",
+    "agency",
     "goals",
-    "campaigns",
+    "okrs",
+    "lead-generation",
     "crm",
-    "knowledge"
+    "campaigns",
+    "social-media",
+    "newsletter",
+    "marketing",
+    "knowledge-graph",
+    "earth-care-network"
   ],
   "mcpServers": {
     "innateos": {

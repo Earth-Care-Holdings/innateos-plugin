@@ -10,10 +10,20 @@
     {
       "name": "innateos",
       "source": "./",
-      "description": "Run your enterprise from Claude with InnateOS.",
+      "description": "Run your business from Claude: goals, customers, campaigns, newsletters and a living knowledge graph of your enterprise.",
       "homepage": "https://innateos.app/claude",
       "category": "productivity",
-      "tags": ["goals", "campaigns", "crm", "knowledge"]
+      "tags": [
+        "goals",
+        "okrs",
+        "lead-generation",
+        "crm",
+        "campaigns",
+        "social-media",
+        "newsletter",
+        "small-business",
+        "knowledge-graph"
+      ]
     }
   ]
 }
