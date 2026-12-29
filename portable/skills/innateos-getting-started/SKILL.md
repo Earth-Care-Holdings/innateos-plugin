@@ -5,7 +5,7 @@ license: MIT
 compatibility: Needs the InnateOS connector (https://innateos.app/mcp, OAuth) with the v1 tools.
 metadata:
   publisher: Earth Care Holdings Inc.
-  version: "2.1.0"
+  version: "2.1.1"
   tools: "enterprises enterprise_switch enterprise_create get_started move_in_start move_in_answer next_actions connect_account_link search send_feedback"
 ---
 # Getting started with InnateOS

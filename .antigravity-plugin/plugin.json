@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "innateos",
   "displayName": "InnateOS",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Your enterprise's knowledge, goals, people and campaigns in one place. Your agent prepares; publishing, sending and spending stay with you, in InnateOS.",
   "logo": "assets/innateos.png",
   "suggestedPrompts": [

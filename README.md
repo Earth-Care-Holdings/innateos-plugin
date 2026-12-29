@@ -12,7 +12,7 @@ You need an InnateOS account on a plan that includes AI app connections: https:/
 | **Claude Code** | `/plugin marketplace add Earth-Care-Holdings/innateos-plugin`, then `/plugin install innateos@innateos`. Run `/mcp`, choose `innateos` and sign in |
 | **Gemini CLI** | `gemini extensions install https://github.com/Earth-Care-Holdings/innateos-plugin`, then `/mcp auth innateos` |
 | **Antigravity** | `agy plugin install https://github.com/Earth-Care-Holdings/innateos-plugin` |
-| **Grok Build** | `grok plugin install https://github.com/Earth-Care-Holdings/innateos-plugin` |
+| **Grok Build** | `grok plugin install https://github.com/Earth-Care-Holdings/innateos-plugin --trust` |
 | **Hermes** | `hermes plugins install "Earth-Care-Holdings/innateos-plugin#portable" --enable`, then `hermes mcp add innateos --url https://innateos.app/mcp --auth oauth` to sign in |
 | **Any app that takes a remote MCP server** | Add `https://innateos.app/mcp` and sign in |
 

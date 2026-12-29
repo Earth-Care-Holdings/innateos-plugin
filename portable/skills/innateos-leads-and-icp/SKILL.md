@@ -5,7 +5,7 @@ license: MIT
 compatibility: Needs the InnateOS connector (https://innateos.app/mcp, OAuth) with the v1 tools.
 metadata:
   publisher: Earth Care Holdings Inc.
-  version: "2.1.0"
+  version: "2.1.1"
   tools: "leads_read signals_read report_read crm_read graph_read graph_propose"
 ---
 # Ideal customers and leads

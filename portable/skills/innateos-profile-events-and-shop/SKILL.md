@@ -5,7 +5,7 @@ license: MIT
 compatibility: Needs the InnateOS connector (https://innateos.app/mcp, OAuth) with the v1 tools.
 metadata:
   publisher: Earth Care Holdings Inc.
-  version: "2.1.0"
+  version: "2.1.1"
   tools: "tool_sets get_business_profile update_profile_draft publish_profile events_read events shop_read brand_kit_read decide_card"
 ---
 # Public profile, events, shop and brand kit

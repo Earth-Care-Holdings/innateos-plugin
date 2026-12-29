@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "innateos",
   "displayName": "InnateOS",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Run your enterprise with InnateOS: get started, see and grow your knowledge graph with sources, set purpose and OKRs, work a Disciplined Entrepreneurship plan, find ideal customers, import context from other AI apps, draft campaigns and run a weekly review. These skills never publish, send or spend: they prepare it, and you finish it in InnateOS.",
   "author": {
     "name": "Earth Care Holdings Inc.",

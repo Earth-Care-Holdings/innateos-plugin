@@ -5,7 +5,7 @@ license: MIT
 compatibility: Needs the InnateOS connector (https://innateos.app/mcp, OAuth) with the v1 tools.
 metadata:
   publisher: Earth Care Holdings Inc.
-  version: "2.1.0"
+  version: "2.1.1"
   tools: "tool_sets site_read site funnel_read funnel forms_read manage_forms media_read media decide_card"
 ---
 # Websites, funnels, forms and pictures

@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "innateos",
-  "version": "2.1.0",
-  "description": "Plan, know and draft for your enterprise from ChatGPT: knowledge with sources, goals, next steps and drafts that wait for your approval.",
+  "version": "2.1.1",
+  "description": "Plan, know and draft for your enterprise from your AI app: knowledge with sources, goals, next steps and drafts that wait for your approval.",
   "author": {
     "name": "Earth Care Holdings, Inc.",
     "url": "https://innateos.app"

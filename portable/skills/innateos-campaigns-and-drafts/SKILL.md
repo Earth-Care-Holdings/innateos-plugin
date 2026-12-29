@@ -5,7 +5,7 @@ license: MIT
 compatibility: Needs the InnateOS connector (https://innateos.app/mcp, OAuth) with the v1 tools.
 metadata:
   publisher: Earth Care Holdings Inc.
-  version: "2.1.0"
+  version: "2.1.1"
   tools: "campaign_read campaign_draft draft_create channels_read events_read event_promo_draft graph_read"
 ---
 # Campaigns and drafts: preview, save to Decide, never publish

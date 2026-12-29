@@ -21,11 +21,11 @@
         "decide",
         "weekly-review"
       ],
-      "version": "2.1.0"
+      "version": "2.1.1"
     }
   ],
   "metadata": {
     "description": "The InnateOS plugin for Claude: twelve skills, a start command and the InnateOS connector (OAuth).",
-    "version": "2.1.0"
+    "version": "2.1.1"
   }
 }
