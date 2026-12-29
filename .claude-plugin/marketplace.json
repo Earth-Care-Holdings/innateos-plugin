@@ -2,28 +2,30 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "innateos",
   "owner": {
-    "name": "InnateOS",
+    "name": "Earth Care Holdings Inc.",
     "url": "https://innateos.app"
   },
-  "description": "The InnateOS plugin for Claude: skills, a start command and the InnateOS connector (OAuth).",
   "plugins": [
     {
       "name": "innateos",
       "source": "./",
-      "description": "Run your business from Claude: goals, customers, campaigns, newsletters and a living knowledge graph of your enterprise.",
+      "description": "InnateOS in Claude: get started, knowledge graph with sources, purpose and OKRs, a Disciplined Entrepreneurship plan, ideal customers, context import, campaigns and a weekly review; you approve in Decide.",
       "homepage": "https://innateos.app/claude",
       "category": "productivity",
       "tags": [
-        "goals",
+        "knowledge-graph",
         "okrs",
-        "lead-generation",
-        "crm",
+        "disciplined-entrepreneurship",
+        "ideal-customer",
         "campaigns",
-        "social-media",
-        "newsletter",
-        "small-business",
-        "knowledge-graph"
-      ]
+        "decide",
+        "weekly-review"
+      ],
+      "version": "2.1.0"
     }
-  ]
+  ],
+  "metadata": {
+    "description": "The InnateOS plugin for Claude: twelve skills, a start command and the InnateOS connector (OAuth).",
+    "version": "2.1.0"
+  }
 }

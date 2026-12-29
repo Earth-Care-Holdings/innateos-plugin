@@ -1,0 +1,11 @@
+{
+  "name": "innateos",
+  "version": "2.1.0",
+  "description": "Run your enterprise from Gemini with InnateOS: what it knows, with sources, its goals, people and campaigns. Your agent prepares; publishing, sending and spending stay with you, in InnateOS.",
+  "mcpServers": {
+    "innateos": {
+      "httpUrl": "https://innateos.app/mcp",
+      "timeout": 60000
+    }
+  }
+}

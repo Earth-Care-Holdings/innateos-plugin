@@ -1,0 +1,57 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "innateos",
+  "version": "2.1.0",
+  "description": "Plan, know and draft for your enterprise from ChatGPT: knowledge with sources, goals, next steps and drafts that wait for your approval.",
+  "author": {
+    "name": "Earth Care Holdings, Inc.",
+    "url": "https://innateos.app"
+  },
+  "homepage": "https://innateos.app/",
+  "repository": "https://github.com/Earth-Care-Holdings/innateos-plugin",
+  "license": "MIT",
+  "keywords": [
+    "founder",
+    "business plan",
+    "goals",
+    "okrs",
+    "knowledge graph",
+    "ideal customer",
+    "campaign drafts",
+    "newsletter",
+    "weekly review",
+    "disciplined entrepreneurship"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "InnateOS",
+        "shortDescription": "Plan growth. Draft campaigns.",
+        "longDescription": "InnateOS connects ChatGPT to your enterprise's workspace: what your business offers, who it serves, its goals and plans, its campaigns, and the sources behind each fact. It is built for founders and small teams who build for excellence over extraction.\n\nAsk where your business stands and get one clear next step. See what InnateOS knows, with what is confirmed kept apart from what is still a proposal. Turn a quarterly ambition into a goal with key results. Work through a Disciplined Entrepreneurship plan one step at a time. Find businesses like your best customer. Bring notes from other AI apps in as proposals. Draft posts, emails and newsletters in your own voice, and run a weekly review.\n\nYou stay in charge. ChatGPT shows you the exact words and destination before anything is saved. Saved work becomes a draft or a proposal. Publishing, sending, paying and confirming a fact are steps you take yourself in InnateOS.\n\nConnect your InnateOS account to get started. Available actions depend on your workspace access and role.",
+        "developerName": "Earth Care Holdings, Inc.",
+        "category": "Business & Operations",
+        "capabilities": [
+          "Interactive"
+        ],
+        "websiteURL": "https://innateos.app/",
+        "supportURL": "https://innateos.app/support",
+        "privacyPolicyURL": "https://innateos.app/privacy",
+        "termsOfServiceURL": "https://innateos.app/terms",
+        "defaultPrompt": [
+          "Where does my business stand, and what should I do first this week?",
+          "Help me set a goal for the next 90 days with key results.",
+          "Draft a LinkedIn post for our page and show me before saving."
+        ],
+        "logo": "./assets/innateos.png",
+        "composerIcon": "./assets/innateos.png"
+      },
+      "onboardingSkill": "./skills/innateos-getting-started/SKILL.md",
+      "publication": {
+        "countries": [
+          "US"
+        ],
+        "release_notes": "First release. Twelve skills and the InnateOS connector: briefings, goals, knowledge with sources, bringing in context from other AI apps, campaign drafts and approvals. Publishing, sending and spending stay with the person, in InnateOS."
+      }
+    }
+  }
+}

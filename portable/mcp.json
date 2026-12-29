@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "innateos": {
+      "type": "streamable-http",
+      "url": "https://innateos.app/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://innateos.app/oauth/authorize",
+            "tokenUrl": "https://innateos.app/oauth/token",
+            "registrationUrl": "https://innateos.app/oauth/register",
+            "resource": "https://innateos.app/mcp",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "read"
+            ],
+            "defaultScopes": [
+              "build"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

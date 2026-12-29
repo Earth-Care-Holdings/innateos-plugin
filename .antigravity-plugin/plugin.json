@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "innateos",
+  "displayName": "InnateOS",
+  "version": "2.1.0",
+  "description": "Your enterprise's knowledge, goals, people and campaigns in one place. Your agent prepares; publishing, sending and spending stay with you, in InnateOS.",
+  "logo": "assets/innateos.png",
+  "suggestedPrompts": [
+    "Where does my business stand, and what should I do first this week?",
+    "Bring what you know about my business into InnateOS",
+    "Draft a LinkedIn post for our page and show me before saving"
+  ],
+  "author": {
+    "name": "Earth Care Holdings, Inc.",
+    "url": "https://innateos.app"
+  },
+  "homepage": "https://innateos.app/claude",
+  "repository": "https://github.com/Earth-Care-Holdings/innateos-plugin",
+  "license": "MIT",
+  "keywords": ["innateos", "founder", "knowledge-graph", "okrs", "campaigns", "weekly-review"]
+}

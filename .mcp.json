@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "innateos": {
+      "type": "http",
+      "url": "https://innateos.app/mcp"
+    }
+  }
+}

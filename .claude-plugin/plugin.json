@@ -2,39 +2,29 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "innateos",
   "displayName": "InnateOS",
-  "version": "1.2.0",
-  "description": "For founders and leaders who build for excellence over extraction, innateOS is the intelligence partner that turns your knowledge and values into a self-driving enterprise: one you own, steered by what you stand for, and connected to companies that do the same.",
+  "version": "2.1.0",
+  "description": "Run your enterprise with InnateOS: get started, see and grow your knowledge graph with sources, set purpose and OKRs, work a Disciplined Entrepreneurship plan, find ideal customers, import context from other AI apps, draft campaigns and run a weekly review. These skills never publish, send or spend: they prepare it, and you finish it in InnateOS.",
   "author": {
-    "name": "InnateOS",
+    "name": "Earth Care Holdings Inc.",
     "url": "https://innateos.app"
   },
   "homepage": "https://innateos.app/claude",
-  "privacyPolicyUrl": "https://www.earthcare.network/legal/privacy",
+  "repository": "https://github.com/Earth-Care-Holdings/innateos-plugin",
   "license": "MIT",
   "keywords": [
     "innateos",
-    "small-business",
     "founder",
-    "practice-growth",
-    "law-firm",
-    "wellness",
-    "regenerative",
-    "agency",
-    "goals",
-    "okrs",
-    "lead-generation",
-    "crm",
-    "campaigns",
-    "social-media",
-    "newsletter",
-    "marketing",
     "knowledge-graph",
-    "earth-care-network"
+    "okrs",
+    "disciplined-entrepreneurship",
+    "ideal-customer",
+    "campaigns",
+    "decide",
+    "weekly-review"
   ],
-  "mcpServers": {
-    "innateos": {
-      "type": "http",
-      "url": "https://innateos.app/mcp"
-    }
-  }
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://innateos.app/docs",
+  "supportUrl": "https://innateos.app/support",
+  "privacyPolicyUrl": "https://innateos.app/privacy",
+  "termsOfServiceUrl": "https://innateos.app/terms"
 }
